@@ -1,0 +1,25 @@
+{
+  "name": "easychamp",
+  "displayName": "EasyChamp",
+  "version": "0.1.0",
+  "description": "Manage the EasyChamp leagues you organize from Claude: read competitions, fixtures and standings, and prepare changes (new competitions, stages, schedules, results) that you approve in EasyChamp. Payments, registrations, rosters and players are out of scope.",
+  "author": {
+    "name": "EasyChamp",
+    "url": "https://easychamp.com"
+  },
+  "homepage": "https://easychamp.com",
+  "icon": "./assets/icon.png",
+  "supportUrl": "https://easychamp.com/support",
+  "privacyPolicyUrl": "https://easychamp.com/privacy",
+  "termsOfServiceUrl": "https://easychamp.com/terms",
+  "keywords": [
+    "easychamp",
+    "league",
+    "tournament",
+    "sports",
+    "schedule",
+    "standings"
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/EasyChampInc/easychamp-claude-plugin"
+}

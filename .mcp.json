@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "easychamp-manage": {
+      "type": "http",
+      "url": "https://easychamp.com/manage/mcp"
+    },
+    "easychamp-league-content": {
+      "type": "http",
+      "url": "https://easychamp.com/mcp"
+    }
+  }
+}

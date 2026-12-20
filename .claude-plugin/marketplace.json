@@ -1,0 +1,15 @@
+{
+  "name": "easychamp",
+  "description": "EasyChamp plugins for Claude",
+  "owner": {
+    "name": "EasyChamp",
+    "url": "https://easychamp.com"
+  },
+  "plugins": [
+    {
+      "name": "easychamp",
+      "source": "./",
+      "description": "Manage the EasyChamp leagues you organize: read competitions, fixtures and standings, and prepare changes that you approve in EasyChamp."
+    }
+  ]
+}
