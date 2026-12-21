@@ -57,7 +57,7 @@ Claude answers with each proposal's approval link. Open it, check the change in 
 
 The plugin sends your requests and the IDs Claude picks to EasyChamp at `easychamp.com`. EasyChamp returns league data from the leagues you organize, or from the ones you picked for the read-only connector. That data then sits in your Claude conversation. Copies already in a conversation cannot be recalled by EasyChamp. The plugin stores nothing itself.
 
-A connection lasts at most one hour today. After that, connect again. You can revoke a connection at any time in EasyChamp under AI assistant > Connected applications.
+A connection lasts at most one hour, and today it usually ends after about 15 minutes. When it ends, connect again. A proposal you already made stays readable after you reconnect, and repeating the same request returns the same proposal, not a second one. You can revoke a connection at any time in EasyChamp under AI assistant > Connected applications.
 
 ## Privacy and support
 
